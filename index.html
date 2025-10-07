@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilustraciones Juan AH - Versión Moderna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="brand-logo">
+            <img src="img/lapiz.png" class="lapiz-img" alt="lapiz logo">
+        </div>
+        <div class="brand-title">
+            <h3>Juan Aguilar Haro</h3>
+            <h1>ILUSTRACIONES JUAN AH</h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#"><i class="fas fa-brush"></i> Galería</a></li>
+            <li><a href="#"><i class="fas fa-concierge-bell"></i> Servicios</a></li>
+            <li><a href="#"><i class="fas fa-comment-dots"></i> Contacto</a></li>
+            <li><a href="#" class="btn-cta">Comprar Productos</a></li>
+        </ul>
+    </nav>
+    
+    <div class="main-container">
+
+        <aside class="sidebar">
+            <div class="ad-banner">
+                <p>¡Nuevos estilos disponibles!</p>
+                <a href="#">
+                    <img src="img/Chimmy.png" alt="Promoción de Retratos"> 
+                </a>
+            </div>
+            
+            <div class="featured-service">
+                <h4>Ilustración Destacada</h4>
+                <p class="scrolling-text">ELIGE YA TU ILUSTRACIÓN</p>
+            </div>
+        </aside>
+
+        <section class="content">
+            
+            <div class="quienes-somos">
+                <h2>¿QUIÉNES SOMOS? <i class="fas fa-users"></i></h2>
+                <p>
+                    <b>Juan AH Ilustraciones</b> es un estudio dedicado a dar vida a tus ideas más creativas. 
+                    Llevamos desde 1999 ofreciendo servicios de dibujo y diseño digital. 
+                    Nuestro compromiso es entregar arte de alta calidad, desde el boceto más simple hasta la ilustración completa y detallada. 
+                    <span>¡La Ilustración es nuestra pasión!</span>
+                </p>
+            </div>
+            
+            <hr>
+
+            <section id="gallery">
+                <h2><i class="fas fa-images"></i>Arte Destacado de la Galería</h2>
+                <div class="art-grid">
+                    <figure class="art-item">
+                        <img src="img/spiderman.png" alt="Ilustración Digital 1">
+                        <figcaption>Spider-man</figcaption>
+                    </figure>
+                    <figure class="art-item">
+                        <img src="img/danielle.png" alt="Ilustración Digital 2">
+                        <figcaption>Danielle - New Jeans</figcaption>
+                    </figure>
+                    <figure class="art-item">
+                        <img src="img/sandia.png" alt="Ilustración Digital 3">
+                        <figcaption>Steven Sandía</figcaption>
+                    </figure>
+                    <figure class="art-item">
+                        <img src="img/tata.png" alt="Ilustración Digital 4">
+                        <figcaption>Tata - BT21</figcaption>
+                    </figure>
+                </div>
+            </section>
+            
+            <hr>
+
+            <section id="services-section">
+                <h2><i class="fas fa-list-alt"></i> Servicios y Precios</h2>
+                <div class="price-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TIPO</th>
+                                <th>DESCRIPCIÓN</th>
+                                <th>PRECIO BASE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><b>Boceto</b></td><td>Líneas simples, sin color, ideal para ideas rápidas.</td><td><b>$10 USD</b></td></tr>
+                            <tr><td><b>Delineado</b></td><td>Dibujo profesional con tinta digital, sin sombreado.</td><td><b>$25 USD</b></td></tr>
+                            <tr><td><b>Coloreado</b></td><td>Delineado con color plano, sin texturas complejas.</td><td><b>$35 USD</b></td></tr>
+                            <tr><td class="destacado"><b>Completo</b></td><td>Ilustración final con sombras, luces y fondo simple.</td><td class="destacado"><b>$48 USD</b></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <hr>
+            
+            <section id="testimonials">
+                <h2><i class="fas fa-star"></i> Lo que dicen nuestros clientes</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>"Vamo a grabar?"</p>
+                        <span class="client-name">- El Prime Supremo</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Go Izquierda?"</p>
+                        <span class="client-name">- El Cuphead</span>
+                    </div>
+                </div>
+            </section>
+
+            <hr>
+
+            <section id="contact-form">
+                <h2><i class="fas fa-envelope"></i> Haz tu Pedido</h2>
+                <form action="/submit-form" method="post">
+                    
+                    <fieldset class="datos">
+                        <legend>INGRESA TUS DATOS</legend> 
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required><br><br>
+
+                        <label for="email">Correo</label>
+                        <input type="email" id="email" name="email" required><br><br>
+
+                        </fieldset>
+                    
+                    <fieldset>
+                        <legend>ELIGE EL TIPO DE ILUSTRACIÓN</legend>
+                        <input type="radio" name="tipo_ilustracion" value="boceto" checked> Boceto<br>
+                        <input type="radio" name="tipo_ilustracion" value="delineado"> Delineado<br>
+                        <input type="radio" name="tipo_ilustracion" value="coloreado"> Coloreado<br>
+                        <input type="radio" name="tipo_ilustracion" value="completo"> Completo<br>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>NIVEL DE SATISFACCIÓN</legend>
+                        <input type="range" id="satisfaccion" name="satisfaccion_nivel" min="0" max="100" value="50" style="width: 100%;">
+                        <div style="display: flex; justify-content: space-between; margin-top: 5px;">
+                            <span class="small-text">Baja</span>
+                            <span class="small-text">Alta</span>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn-submit">Enviar Pedido</button>
+                        <button type="reset" class="btn-reset">Borrar Datos</button>
+                    </div>
+                </form>
+            </section>
+        </section>
+    </div>
+
+    <footer>
+        Juan AH - Todos los derechos reservados 2025
+    </footer>
+</body>
+</html> 
